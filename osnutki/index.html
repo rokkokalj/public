@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111311" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Osnutki">
+<title>Osnutki</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://api.github.com; img-src 'self'; base-uri 'none'; form-action 'none'">
+</head>
+<body>
+<div id="app"></div>
+<dialog id="ask" aria-labelledby="ask-title">
+  <form method="dialog" class="ask">
+    <h2 id="ask-title"></h2>
+    <p id="ask-body"></p>
+    <div class="ask-actions">
+      <button type="submit" value="cancel" class="btn btn-ghost">Prekliči</button>
+      <button type="submit" value="ok" id="ask-ok" class="btn btn-danger">Potrdi</button>
+    </div>
+  </form>
+</dialog>
+<noscript><p class="wrap">Osnutki potrebujejo JavaScript v brskalniku. Zunanjih storitev ni.</p></noscript>
+<script src="model.js"></script>
+<script src="github.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
